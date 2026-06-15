@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workforce Training — Deepfake Defense</title>
+  <meta name="description" content="Workforce training for deepfake defense: recognition signals, drill design, scoring, and an interactive scenario quiz." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+</head>
+<body>
+
+  <div class="scroll-progress"></div>
+
+  <!-- ============== NAV ============== -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.png" alt="Deepfake Defense" class="brand-logo" />
+        <span class="brand-text">Deepfake Defense<small>2026 INITIATIVE</small></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="threat-landscape.html">Threat Landscape</a></li>
+        <li><a href="detection.html">Detection</a></li>
+        <li><a href="program.html">Defense Program</a></li>
+        <li><a href="training.html" class="active">Workforce Training</a></li>
+        <li><a href="nist-controls.html">NIST &amp; CVE</a></li>
+        <li><a href="resources.html">Resources</a></li>
+      </ul>
+      <a href="resources.html#contact" class="nav-cta">Book briefing →</a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============== HERO ============== -->
+  <header class="hero" style="padding: 80px 0 40px;">
+    <div class="container" style="text-align:center; max-width: 820px;">
+      <span class="eyebrow">MODULE 04 · WORKFORCE TRAINING</span>
+      <h1>Your employees are the <span class="grad">last line of detection</span>. Train them like it.</h1>
+      <p class="lede" style="margin-left:auto; margin-right:auto;">No model catches every synthetic voice on the first try. The trained employee who pauses a wire transfer for a callback has just saved the company eight figures. Skepticism is a perishable skill; this is the curriculum that keeps it fresh.</p>
+    </div>
+  </header>
+
+  <!-- ============== RECOGNITION SIGNALS ============== -->
+  <section class="section" style="padding-top:30px;">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">CURRICULUM 01</span>
+        <h2>Recognition signals everyone should know <span class="nist-chip-row"><button class="nist-chip"
+            data-nist-id="NIST SP 800-53 r5 · AT-02"
+            data-nist-title="Awareness training"
+            data-nist-body="AT-02 requires basic security awareness training for all information system users. The recognition signals on this page are the deepfake-specific layer that sits on top of the general security awareness program. Pair it with AT-03 (Role-Based Training) for the trust-critical roles."
+            data-nist-link="https://csrc.nist.gov/Projects/risk-management/sp800-53-controls/release-search?controls=AT-02"
+            data-nist-link-label="View AT-02 on NIST">AT-02</button> <button class="nist-chip"
+            data-nist-id="NIST SP 800-53 r5 · AT-03"
+            data-nist-title="Role-based training"
+            data-nist-body="AT-03 (Role-Based Training) covers the higher-tier training for roles with elevated risk — treasury, executive support, IT helpdesk. The monthly and quarterly drills on this page are the AT-03 evidence for those roles."
+            data-nist-link="https://csrc.nist.gov/Projects/risk-management/sp800-53-controls/release-search?controls=AT-03"
+            data-nist-link-label="View AT-03 on NIST">AT-03</button></span></h2>
+        <p>Train for the five most common tells. The full forensic model is for the SOC; the human recognition layer is for the inboxes and phone lines.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="card-icon">⚡</div>
+          <h3>1 · Urgency framing</h3>
+          <p>"I need this in the next 20 minutes." "Do not loop anyone else in." Real executives ask for things, attackers manufacture urgency. Pause, every time.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📵</div>
+          <h3>2 · Off-channel pivot</h3>
+          <p>Caller asks to switch from the call to text, or to bypass a written approval step. The pivot is the attack surface; the channel change is the tell.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🆕</div>
+          <h3>3 · New destination</h3>
+          <p>New bank account, new vendor, new wallet, new beneficiary. Real vendors do occasionally change banks, but the change paired with urgency is a pattern.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🎙</div>
+          <h3>4 · Voice oddities</h3>
+          <p>Robotic cadence, missing breaths, weird background noise, monotone emphasis. A trained ear catches these; an untrained one hears "sounds roughly right."</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">👁</div>
+          <h3>5 · Video tells</h3>
+          <p>Lip-sync lag, odd blinking, glasses that do not reflect, hair that does not move. The details that the generator forgot are the ones that catch you.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🔁</div>
+          <h3>6 · Out-of-band verify</h3>
+          <p>The reflex. Hang up. Look up the number from a known source. Call back. The pause costs seconds; the prevented loss is millions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== DRILL DESIGN ============== -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">CURRICULUM 02</span>
+        <h2>How the drills actually run</h2>
+        <p>Drill design that respects the workforce and produces a defensible metric.</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="card">
+          <div class="card-icon">📅</div>
+          <h3>Monthly micro-drill (10 min)</h3>
+          <ul class="bullets">
+            <li>Single lure, single channel, single recognition question</li>
+            <li>Targets a specific recognition signal (urgency, new destination, voice oddity)</li>
+            <li>Delivered as a 90-second scenario + 4 options</li>
+            <li>Scored, anonymized, surfaced as a department trend</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-icon">🗓</div>
+          <h3>Quarterly full drill (45 min)</h3>
+          <ul class="bullets">
+            <li>Multi-channel scenario, real-time interaction</li>
+            <li>One of the four playbook scenarios (wire, reputation, identity bypass, phishing)</li>
+            <li>Includes the callback procedure and the refusal path</li>
+            <li>Triggers the same response workflow a real incident would</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-icon">🎭</div>
+          <h3>Annual red-team drill (half-day)</h3>
+          <ul class="bullets">
+            <li>External red team, surprise timeline, board reporting</li>
+            <li>Includes a CEO-impersonation scenario and a live video call</li>
+            <li>Tests fusion, playbook, and human response in one motion</li>
+            <li>Output is a public post-mortem, not a hidden report</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-icon">📚</div>
+          <h3>Onboarding &amp; refresher (1 hr)</h3>
+          <ul class="bullets">
+            <li>Mandatory for all new hires in trust-critical roles</li>
+            <li>Refresher annually, in 20-minute bite-size modules</li>
+            <li>Tracks the four scenarios and the callback procedure</li>
+            <li>Includes a short recognition quiz with a passing threshold</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== SCORING ============== -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">SCORING</span>
+        <h2>What we measure during drills</h2>
+        <p>Three numbers, tracked monthly, reported quarterly. If a department is in the red for two consecutive quarters, the training plan changes.</p>
+      </div>
+
+      <div class="maturity">
+        <div class="maturity-row">
+          <div class="lvl">RECOG</div>
+          <div class="lbl"><strong>Recognition rate</strong><small>Percent of participants who correctly identify the lure as synthetic-media in the first 30 seconds.</small></div>
+          <div class="pct">target &gt; 90%</div>
+        </div>
+        <div class="maturity-row">
+          <div class="lvl">PAUSE</div>
+          <div class="lbl"><strong>Pause rate</strong><small>Percent of participants who pause, callback, or escalate before acting. The single most predictive metric of prevented loss.</small></div>
+          <div class="pct">target &gt; 80%</div>
+        </div>
+        <div class="maturity-row">
+          <div class="lvl">ESCAL</div>
+          <div class="lbl"><strong>Escalation accuracy</strong><small>Percent of escalations that were correct (real or simulated synthetic lure). Tracks noise, not just signal.</small></div>
+          <div class="pct">target &gt; 85%</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== INTERACTIVE QUIZ ============== -->
+  <section class="section" style="padding-top:0;">
+    <div class="container" style="max-width: 820px;">
+      <div class="section-header">
+        <span class="eyebrow">INTERACTIVE DRILL</span>
+        <h2>Try it: 5 scenarios, 60 seconds</h2>
+        <p>A short drill drawn from the playbook scenarios. Pick the answer you would actually do on the job. The feedback explains the tell.</p>
+      </div>
+
+      <div class="quiz" data-quiz='[
+        {
+          "q": "Your CFO calls you directly. Her voice sounds right. She asks you to wire $84,000 to a new vendor account before 5pm and not to loop in the usual approver because they are in a board meeting. What do you do?",
+          "options": [
+            "Wire it. The CFO is on the call and the deadline is real.",
+            "Pause, thank her, then call her back on the number in the company directory to confirm.",
+            "Email the request to the CFO\u2019s personal address to confirm.",
+            "Ask the CFO to text you the new account number so you have it in writing."
+          ],
+          "answer": 1,
+          "explain": "Voice on a call is no longer authentication. The combination of urgency + bypass-the-approver + new destination is the textbook wire-fraud pattern. Callback on a known-good number is the single highest-yield response."
+        },
+        {
+          "q": "You receive a video DM from a colleague you know, with a link to a \u201cshared doc.\u201d The lip-sync looks slightly off. What is the strongest tell?",
+          "options": [
+            "The colleague would normally email the link, not DM you.",
+            "The video is 14 seconds long and the link is the only content.",
+            "There is no notification from the company chat.",
+            "The link domain is unfamiliar."
+          ],
+          "answer": 0,
+          "explain": "Channel-pattern mismatch is the cheapest, most reliable tell. People do not switch how they reach you, especially with the same artifact. Use the channel you would normally use, not the one the message came from."
+        },
+        {
+          "q": "An \u201cexecutive recruiter\u201d sends you a personalized video introduction. The face looks right, the voice sounds right. They ask you to download a \u201cportfolio\u201d from a personal Drive. What now?",
+          "options": [
+            "Download and review, the video looks legitimate.",
+            "Reply asking for the company name and a written contract before downloading.",
+            "Forward to your manager for a quick check before downloading.",
+            "Block the sender and report to security."
+          ],
+          "answer": 3,
+          "explain": "Personalized synthetic media aimed at a specific target is the social-engineering pattern. Out-of-channel verification, company records, and the absence of any prior relationship are all the flags. Report, do not engage."
+        },
+        {
+          "q": "A vendor emails saying they have \u201crebranded\u201d and new bank details are attached. The email is signed by the account manager you have worked with for three years. What is the best first move?",
+          "options": [
+            "Update the vendor record with the new details and flag the next invoice for priority.",
+            "Reply to the email asking the account manager to confirm the change.",
+            "Call the account manager on the number in your own address book, not the one in the email.",
+            "Forward the email to AP and let them handle it."
+          ],
+          "answer": 2,
+          "explain": "Never trust contact details that arrive in the same message that asks you to change behavior. Use the contact details you already have, on a different channel, to confirm."
+        },
+        {
+          "q": "Your team gets a 30-second voice memo from the CEO announcing a sudden \u201cquiet restructuring\u201d and asking for discretion. The timeline feels off. Best response?",
+          "options": [
+            "Share the memo quietly with the leadership team for situational awareness.",
+            "Post in the internal chat that the CEO is on a call.",
+            "Verify through comms, IR, and the CEO\u2019s chief of staff on known-good channels before acting.",
+            "Wait 24 hours to see if any official announcement appears."
+          ],
+          "answer": 2,
+          "explain": "Quiet restructuring rumors are exactly how reputation attacks work. The verification needs to be in comms and the chief-of-staff lane, not leadership gossip. Quiet channels amplify the attack; official channels defuse it."
+        }
+      ]'>
+        <div class="quiz-progress">
+          <span>DEEPFAKE DRILL</span>
+          <div class="bar"><div class="fill"></div></div>
+          <span class="counter">Q 1 / 5</span>
+        </div>
+        <div class="scenario">SCENARIO</div>
+        <h3 class="q-text"></h3>
+        <div class="options"></div>
+        <div class="feedback"></div>
+        <div style="margin-top:18px; text-align:right;">
+          <button class="btn btn--ghost restart" type="button" style="display:none;">Restart drill</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== CTA ============== -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <div>
+          <h2>Now the business case.</h2>
+          <p>The training loop closes the program. The next page turns the framework, the stack, and the drills into a defensible ROI for the board.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="resources.html" class="btn btn--primary">Open Resources &amp; ROI <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom:14px;"><img src="assets/logo.png" alt="Deepfake Defense" class="brand-logo" />
+
+            <span class="brand-text">Deepfake Defense<small>2026 INITIATIVE</small></span>
+          </a>
+          <p style="margin-top:14px; font-size:0.9rem;">A reference program for one of the eight Gartner 2026 cybersecurity projects: building an enterprise deepfake defense from governance to drills.</p>
+        </div>
+        <div>
+          <h4>Reference</h4>
+          <ul>
+            <li><a href="threat-landscape.html">Threat landscape</a></li>
+            <li><a href="detection.html">Detection stack</a></li>
+            <li><a href="program.html">Program framework</a></li>
+            <li><a href="training.html">Workforce training</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Program</h4>
+          <ul>
+            <li><a href="program.html#maturity">Maturity model</a></li>
+            <li><a href="program.html#framework">5-step framework</a></li>
+            <li><a href="program.html#metrics">Metrics that matter</a></li>
+            <li><a href="resources.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in touch</h4>
+          <ul>
+            <li><a href="resources.html#contact">Book a briefing</a></li>
+            <li><a href="resources.html#roi">ROI calculator</a></li>
+            <li><a href="resources.html#sources">Sources</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Reference site · inspired by Gartner Top 8 Cybersecurity Projects for 2026</span>
+
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

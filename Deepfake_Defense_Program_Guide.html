@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Deepfake Defense Program - Complete Reference Guide</title>
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 40px; line-height: 1.8; color: #333; }
+    h1 { color: #1a365d; border-bottom: 3px solid #4cd2ff; padding-bottom: 10px; }
+    h2 { color: #2d3748; margin-top: 40px; border-left: 4px solid #8b5cf6; padding-left: 15px; }
+    h3 { color: #4a5568; }
+    .subtitle { font-size: 1.2em; color: #666; }
+    .highlight { background: linear-gradient(135deg, #4cd2ff, #8b5cf6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: bold; }
+    .stat-box { background: #f7fafc; border: 1px solid #e2e8f0; padding: 20px; margin: 20px 0; border-radius: 8px; }
+    .stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; }
+    .stat-item { text-align: center; }
+    .stat-number { font-size: 2em; font-weight: bold; color: #4cd2ff; }
+    .stat-label { font-size: 0.9em; color: #666; }
+    .pillar { background: #f7fafc; padding: 15px; margin: 10px 0; border-radius: 8px; border-left: 4px solid #f472b6; }
+    .attack-type { background: #fff5f5; padding: 15px; margin: 10px 0; border-radius: 8px; }
+    .detection-layer { background: #f0fff4; padding: 15px; margin: 10px 0; border-radius: 8px; border-left: 4px solid #34d399; }
+    .control-card { background: #ebf8ff; padding: 15px; margin: 10px 0; border-radius: 8px; }
+    .nist-chip { display: inline-block; background: #e9d8fd; padding: 4px 12px; border-radius: 20px; font-size: 0.85em; margin: 2px; }
+    .url-link { color: #3182ce; text-decoration: none; }
+    .url-link:hover { text-decoration: underline; }
+    table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+    th, td { padding: 12px; text-align: left; border-bottom: 1px solid #e2e8f0; }
+    th { background: #edf2f7; }
+    .note { background: #fffaf0; border-left: 4px solid #f6ad55; padding: 15px; margin: 20px 0; }
+    .toc { background: #f7fafc; padding: 20px; border-radius: 8px; }
+    .toc ul { list-style: none; padding-left: 0; }
+    .toc li { padding: 8px 0; border-bottom: 1px solid #e2e8f0; }
+    .toc a { color: #4a5568; text-decoration: none; }
+    .toc a:hover { color: #4cd2ff; }
+    .footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid #e2e8f0; font-size: 0.9em; color: #666; }
+  </style>
+</head>
+<body>
+
+<h1>Deepfake Defense Program</h1>
+<p class="subtitle">A Complete Reference Guide for Building Enterprise Deepfake Defense</p>
+<p><em>Inspired by Gartner Top 8 Cybersecurity Projects for 2026</em></p>
+
+<div class="toc">
+  <h3>Table of Contents</h3>
+  <ul>
+    <li>1. <a href="#overview">Executive Overview</a></li>
+    <li>2. <a href="#threat-landscape">Threat Landscape</a></li>
+    <li>3. <a href="#detection">Detection Stack</a></li>
+    <li>4. <a href="#program">Defense Program Framework</a></li>
+    <li>5. <a href="#training">Workforce Training</a></li>
+    <li>6. <a href="#nist">NIST & CVE Controls</a></li>
+    <li>7. <a href="#resources">ROI & Resources</a></li>
+    <li>8. <a href="#references">Reference URLs</a></li>
+  </ul>
+</div>
+
+<h2 id="overview">1. Executive Overview</h2>
+
+<h3>What is a Deepfake?</h3>
+<p>Deepfakes are synthetic media created using artificial intelligence - audio voice clones, video face-swaps, and fabricated images/documents. The technology has crossed from novelty to a <span class="highlight">board-level risk</span>.</p>
+
+<div class="stat-box">
+  <div class="stat-grid">
+    <div class="stat-item">
+      <div class="stat-number">300%</div>
+      <div class="stat-label">YoY rise in deepfake incidents</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">$40B</div>
+      <div class="stat-label">Expected fraud losses by 2027</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">6s</div>
+      <div class="stat-label">Time to clone a voice from sample</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">1 in 3</div>
+      <div class="stat-label">Orgs faced AI-driven attack in 2025</div>
+    </div>
+  </div>
+</div>
+
+<h3>The Four Pillars of Deepfake Defense</h3>
+<div class="pillar">
+  <strong>Pillar 01: Govern</strong> - Policy, ownership, escalation paths, and clear incident definitions
+</div>
+<div class="pillar">
+  <strong>Pillar 02: Detect</strong> - Layered detection across media, identity, and behavior
+</div>
+<div class="pillar">
+  <strong>Pillar 03: Respond</strong> - Pre-approved playbooks for common scenarios
+</div>
+<div class="pillar">
+  <strong>Pillar 04: Train</strong> - Continuous workforce conditioning with quarterly drills
+</div>
+
+<div class="note">
+  <strong>Why This Matters:</strong> By 2026, attacks using generative AI to impersonate humans will drive a 50 percent reduction in trust in digital communications. The asymmetry is brutal - attackers need to succeed once; defenders need to be right every time.
+</div>
+
+<h2 id="threat-landscape">2. Threat Landscape</h2>
+
+<h3>Four Families of Deepfake Attacks</h3>
+
+<div class="attack-type">
+  <h3>1. Financial Impersonation</h3>
+  <p>Voice or video impersonation of a senior executive instructing finance/treasury to wire funds, change vendor bank details, or release credentials.</p>
+  <ul>
+    <li>CFO call asking for urgent wire transfer</li>
+    <li>CEO voicemail instructing a quiet acquisition</li>
+    <li>Vendor "rebrand" with new payment instructions</li>
+  </ul>
+</div>
+
+<div class="attack-type">
+  <h3>2. Reputation & Market Manipulation</h3>
+  <p>Fabricated video of an executive making controversial statements, leaked ahead of earnings, M&A, or regulatory events.</p>
+  <ul>
+    <li>Fake earnings warning video before real call</li>
+    <li>Forged regulator speech announcing a fine</li>
+    <li>Fabricated executive misconduct footage</li>
+  </ul>
+</div>
+
+<div class="attack-type">
+  <h3>3. Identity & Access Bypass</h3>
+  <p>Synthetic face, voice, or document used to defeat biometric verification, KYC onboarding, or IT helpdesk resets.</p>
+  <ul>
+    <li>Voice clone calling IT helpdesk</li>
+    <li>Face-swap passing video-based KYC</li>
+    <li>Synthetic passport for vendor onboarding</li>
+  </ul>
+</div>
+
+<div class="attack-type">
+  <h3>4. Social Engineering at Scale</h3>
+  <p>Targeted phishing with personalized video/voicemail - click-through rates 4x to 8x higher than text-only.</p>
+  <ul>
+    <li>Personalized "you are mentioned" video</li>
+    <li>Executive urgency message to finance team</li>
+  </ul>
+</div>
+
+<h2 id="detection">3. Detection Stack</h2>
+
+<h3>Three-Layer Detection Architecture</h3>
+
+<div class="detection-layer">
+  <h3>Layer 1: Media Forensics</h3>
+  <p>Pixel-level and audio-frame analysis: lip-sync alignment, spectral artifacts, GAN fingerprints, motion consistency, compression history.</p>
+  <span class="nist-chip">visual</span> <span class="nist-chip">acoustic</span> <span class="nist-chip">artifacts</span>
+</div>
+
+<div class="detection-layer">
+  <h3>Layer 2: Identity & Provenance</h3>
+  <p>Cryptographic signing of authentic media at point of capture. C2PA-style content credentials, voice enrollment, known-good face templates.</p>
+  <span class="nist-chip">C2PA</span> <span class="nist-chip">enrollment</span> <span class="nist-chip">signing</span>
+</div>
+
+<div class="detection-layer">
+  <h3>Layer 3: Behavior & Context</h3>
+  <p>Call from new number, payment to new account, urgency framing, off-channel ask, time-of-day anomaly, geolocation mismatch.</p>
+  <span class="nist-chip">call meta</span> <span class="nist-chip">payment</span> <span class="nist-chip">urgency</span>
+</div>
+
+<div class="note">
+  <strong>Key Insight:</strong> Each layer catches what the others miss. Fusing them turns "synthetic media exists somewhere" into a useful decision in the time window the defender actually has.
+</div>
+
+<h2 id="program">4. Defense Program Framework</h2>
+
+<h3>5-Step Implementation Framework</h3>
+
+<table>
+  <tr><th>Step</th><th>Phase</th><th>Description</th></tr>
+  <tr><td>1</td><td>Charter & Owner</td><td>Single accountable leader, board-level sponsor, signed charter</td></tr>
+  <tr><td>2</td><td>Risk Baseline</td><td>Inventory trust-critical surfaces, rank by likelihood and impact</td></tr>
+  <tr><td>3</td><td>Stack & Playbooks</td><td>Pick detection layers, wire fusion, write playbooks for top 4 scenarios</td></tr>
+  <tr><td>4</td><td>Train & Drill</td><td>Quarterly drills on four scenarios, monthly micro-drills</td></tr>
+  <tr><td>5</td><td>Measure & Iterate</td><td>Report time-to-detect, false-positive rate, drill performance</td></tr>
+</table>
+
+<h3>Maturity Model</h3>
+<table>
+  <tr><th>Level</th><th>Description</th></tr>
+  <tr><td>L0</td><td>No program - reactive after incident</td></tr>
+  <tr><td>L1</td><td>Aware but no formal program</td></tr>
+  <tr><td>L2</td><td>Basic detection, ad-hoc training</td></tr>
+  <tr><td>L3</td><td>Full program with runbooks and drills</td></tr>
+  <tr><td>L4</td><td>Continuous improvement, red team validated</td></tr>
+</table>
+
+<h3>Program Timeline</h3>
+<p>Plan for <strong>6 to 9 months</strong> from kickoff to first measurable drill.</p>
+
+<h2 id="training">5. Workforce Training</h2>
+
+<h3>Recognition Signals - What Everyone Should Know</h3>
+
+<div class="pillar">
+  <h3>1. Urgency Framing</h3>
+  <p>"I need this in the next 20 minutes." "Do not loop anyone else in." Real executives ask for things; attackers manufacture urgency. <strong>Pause every time.</strong></p>
+</div>
+
+<div class="pillar">
+  <h3>2. Off-Channel Pivot</h3>
+  <p>Caller asks to switch from call to text, or bypass written approval. The pivot is the attack surface.</p>
+</div>
+
+<div class="pillar">
+  <h3>3. Audio Quality Tells</h3>
+  <p>Background noise, slight robotic quality, inconsistent tone, unnatural pacing. Listen for what's "off."</p>
+</div>
+
+<div class="pillar">
+  <h3>4. Request Anomaly</h3>
+  <p>Unusual request for the person - different from their normal behavior pattern.</p>
+</div>
+
+<div class="pillar">
+  <h3>5. Timing Mismatch</h3>
+  <p>Call at unusual hour, right before deadline, when executive is known to be traveling.</p>
+</div>
+
+<h3>Drill Schedule</h3>
+<ul>
+  <li><strong>Monthly micro-drills:</strong> Quick 5-minute behavior signal reminders</li>
+  <li><strong>Quarterly full drills:</strong> Full scenario simulations on four common attack types</li>
+  <li><strong>Target:</strong> >90% recognition rate sustained across 4 quarters</li>
+</ul>
+
+<div class="note">
+  <strong>Critical:</strong> Skepticism is a perishable skill. Recognition rates decay in 90 days without drills. The trained employee who pauses a wire transfer for a callback has just saved the company eight figures.
+</div>
+
+<h2 id="nist">6. NIST & CVE Controls</h2>
+
+<h3>NIST SP 800-53 Rev. 5 Control Mapping</h3>
+
+<table>
+  <tr><th>Control</th><th>Area</th><th>Deepfake Application</th></tr>
+  <tr><td>RA-3</td><td>Risk Assessment</td><td>Periodic assessment of deepfake risk to organizational operations</td></tr>
+  <tr><td>AC-02</td><td>Account Management</td><td>Identity & access lifecycle - tight provisioning, step-up auth</td></tr>
+  <tr><td>AC-07</td><td>Unsuccessful Logins</td><td>Rate limiting on voice/face authentication attempts</td></tr>
+  <tr><td>IA-02</td><td>MFA</td><td>Phishing-resistant MFA (FIDO2/WebAuthn) defeats voice-cloned push</td></tr>
+  <tr><td>IA-05</td><td>Authenticator Management</td><td>Biometric paired with liveness detection</td></tr>
+  <tr><td>IR-04</td><td>Incident Handling</td><td>Playbook testing with tabletop quarterly</td></tr>
+  <tr><td>AT-02</td><td>Awareness Training</td><td>Monthly micro-drill + quarterly full drill</td></tr>
+  <tr><td>SI-04</td><td>System Monitoring</td><td>Behavioral anomaly fused with media forensics</td></tr>
+  <tr><td>PM-16</td><td>Threat Modeling</td><td>Apply NIST AI 100-2 taxonomy annually</td></tr>
+  <tr><td>SR-10</td><td>Inspect Documents</td><td>C2PA signing on organizationally generated media</td></tr>
+</table>
+
+<h3>Additional NIST References</h3>
+<ul>
+  <li><strong>NIST AI 100-2:</strong> Adversarial Machine Learning Taxonomy - synthetic media under Evasion family</li>
+  <li><strong>CVE/CWE Catalog:</strong> Known vulnerabilities for biometric bypass, MFA abuse, identity spoofing</li>
+</ul>
+
+<h2 id="resources">7. ROI & Resources</h2>
+
+<h3>Business Case - The Numbers</h3>
+<div class="stat-box">
+  <div class="stat-grid">
+    <div class="stat-item">
+      <div class="stat-number">$2.4M</div>
+      <div class="stat-label">Annual program cost</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">$26M</div>
+      <div class="stat-label">Avoided expected loss</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">10x</div>
+      <div class="stat-label">Return multiple</div>
+    </div>
+  </div>
+</div>
+
+<h3>How ROI is Built</h3>
+<ul>
+  <li><strong>Direct avoided loss:</strong> wire fraud, invoice fraud, vendor fraud, credential bypass</li>
+  <li><strong>Indirect avoided loss:</strong> incident response, legal fees, regulatory fine, reputation</li>
+  <li><strong>Program cost includes:</strong> detection stack, drills, IR retainer, dedicated program owner</li>
+</ul>
+
+<h3>Contact & Resources</h3>
+<p>For briefings, questions, or deeper engagement with this program framework.</p>
+
+<h2 id="references">8. Reference URLs</h2>
+
+<h3>NIST Controls</h3>
+<ul>
+  <li><a href="https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final" class="url-link">NIST SP 800-53 Rev. 5</a> - Security and Privacy Controls</li>
+  <li><a href="https://csrc.nist.gov/Projects/risk-management/sp800-53-controls/release-search?controls=RA-03" class="url-link">RA-3 Risk Assessment</a></li>
+  <li><a href="https://csrc.nist.gov/Projects/risk-management/sp800-53-controls/release-search?controls=SI-04" class="url-link">SI-04 System Monitoring</a></li>
+  <li><a href="https://csrc.nist.gov/Projects/risk-management/sp800-53-controls/release-search?controls=AT-02" class="url-link">AT-02 Awareness Training</a></li>
+  <li><a href="https://csrc.nist.gov/Projects/risk-management/sp800-53-controls/release-search?controls=AT-03" class="url-link">AT-03 Role-Based Training</a></li>
+  <li><a href="https://csrc.nist.gov/Projects/risk-management/sp800-53-controls/release-search?controls=IR-04" class="url-link">IR-04 Incident Handling</a></li>
+  <li><a href="https://csrc.nist.gov/Projects/risk-management/sp800-53-controls/release-search?controls=CA-07" class="url-link">CA-07 Continuous Monitoring</a></li>
+</ul>
+
+<h3>NIST AI Standards</h3>
+<ul>
+  <li><a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2.pdf" class="url-link">NIST AI 100-2</a> - Adversarial Machine Learning Taxonomy</li>
+</ul>
+
+<h3>Industry Standards</h3>
+<ul>
+  <li><a href="https://c2pa.org/" class="url-link">C2PA</a> - Coalition for Content Provenance and Authenticity</li>
+  <li><a href="https://nvd.nist.gov/" class="url-link">NVD</a> - National Vulnerability Database</li>
+</ul>
+
+<h3>Gartner Research</h3>
+<ul>
+  <li>Gartner Top 8 Cybersecurity Projects for 2026</li>
+</ul>
+
+<div class="footer">
+  <p><strong>Document Information</strong></p>
+  <p>Deepfake Defense Program Reference Guide</p>
+  <p>Based on website: deepfake-defense (static HTML/CSS/JS)</p>
+  <p>Last Updated: 2026</p>
+  <p style="margin-top: 20px; padding-top: 20px; border-top: 1px solid #e2e8f0;"><strong>Inspired and Knowledge Shared by:</strong><br>Venkatesh Ammireddy<br><em>Independent UX Architect / Lead UX Director</em></p>
+  <p style="margin-top: 15px;">This document is for educational and reference purposes.</p>
+</div>
+
+</body>
+</html>

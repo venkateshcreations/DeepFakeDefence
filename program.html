@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Defense Program — Deepfake Defense</title>
+  <meta name="description" content="The deepfake defense program framework: 5 phases, maturity model, roles, metrics, and runbooks." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+</head>
+<body>
+
+  <div class="scroll-progress"></div>
+
+  <!-- ============== NAV ============== -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.png" alt="Deepfake Defense" class="brand-logo" />
+        <span class="brand-text">Deepfake Defense<small>2026 INITIATIVE</small></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="threat-landscape.html">Threat Landscape</a></li>
+        <li><a href="detection.html">Detection</a></li>
+        <li><a href="program.html" class="active">Defense Program</a></li>
+        <li><a href="training.html">Workforce Training</a></li>
+        <li><a href="nist-controls.html">NIST &amp; CVE</a></li>
+        <li><a href="resources.html">Resources</a></li>
+      </ul>
+      <a href="resources.html#contact" class="nav-cta">Book briefing →</a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============== HERO ============== -->
+  <header class="hero" style="padding: 80px 0 40px;">
+    <div class="container" style="text-align:center; max-width: 820px;">
+      <span class="eyebrow">MODULE 03 · DEFENSE PROGRAM</span>
+      <h1>From <span class="grad">scattered controls</span> to a <span class="grad">single program</span>.</h1>
+      <p class="lede" style="margin-left:auto; margin-right:auto;">A working deepfake defense is a program, not a project. It has an owner, a charter, a budget, a maturity model, runbooks, and metrics. This module gives you the shape of it.</p>
+    </div>
+  </header>
+
+  <!-- ============== 5-STEP FRAMEWORK ============== -->
+  <section id="framework" class="section" style="padding-top:30px;">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">5-STEP FRAMEWORK</span>
+        <h2>From zero to a defensible program</h2>
+        <p>Sequenced for the org chart, not the slide deck. Plan for 6 to 9 months from kickoff to first measurable drill.</p>
+      </div>
+
+      <div class="framework">
+        <div class="fw-step">
+          <div class="num">1</div>
+          <h4>Charter &amp; owner</h4>
+          <p>Single accountable leader, board-level sponsor, signed charter. Without this, every other step drifts.</p>
+        </div>
+        <div class="fw-step">
+          <div class="num">2</div>
+          <h4>Risk baseline</h4>
+          <p>Inventory the trust-critical surfaces. Rank by likelihood and impact. The heatmap on the previous page is the starting point.</p>
+        </div>
+        <div class="fw-step">
+          <div class="num">3</div>
+          <h4>Stack &amp; playbooks</h4>
+          <p>Pick the detection layers, wire the fusion, and write the playbooks for the top 4 scenarios.</p>
+        </div>
+        <div class="fw-step">
+          <div class="num">4</div>
+          <h4>Train &amp; drill</h4>
+          <p>Quarterly drills on the four scenarios, monthly micro-drills on behavior signals. Recognition rate is a tracked metric.</p>
+        </div>
+        <div class="fw-step">
+          <div class="num">5</div>
+          <h4>Measure &amp; iterate</h4>
+          <p>Report time-to-detect, false-positive rate, and drill performance. Re-baseline annually as models evolve.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== ROLES ============== -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">RACI</span>
+        <h2>Who actually owns this <span class="nist-chip-row"><button class="nist-chip"
+            data-nist-id="NIST SP 800-53 r5"
+            data-nist-title="Program management (PM family)"
+            data-nist-body="The PM control family in NIST SP 800-53 Rev. 5 covers information security program management — roles, responsibilities, resources, plan, and strategy. PM-09 (Risk Management Strategy) and PM-15 (Security and Privacy Groups and Associations) are the controls that anchor who owns what in a deepfake defense program."
+            data-nist-link="https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+            data-nist-link-label="View PM family on NIST">PM-09 · PM-15</button></span></h2>
+        <p>Roles for a mid-to-large enterprise. Smaller orgs collapse the rows; the responsibility stays.</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="card">
+          <div class="card-icon">🛡</div>
+          <h3>CISO / Program owner</h3>
+          <p>Single accountable leader. Sets policy, owns budget, reports to the board quarterly on program health. The role that turns scattered activity into a program.</p>
+          <ul class="bullets">
+            <li>Charter authority and budget sign-off</li>
+            <li>Quarterly board report on incidents and drills</li>
+            <li>Owns the cross-functional steering committee</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-icon">🔍</div>
+          <h3>Fraud &amp; treasury</h3>
+          <p>The team closest to the highest-impact attack surface. Defines the wire-transfer runbook and the "challenge" thresholds for outbound payments.</p>
+          <ul class="bullets">
+            <li>Defines payment destination risk scores</li>
+            <li>Owns the out-of-band verification procedure</li>
+            <li>Trains finance analysts on the playbook</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-icon">🧑‍💻</div>
+          <h3>SOC &amp; IR lead</h3>
+          <p>Runs the daily detection signals, owns the response playbooks, coordinates the IR handoff when a confirmed synthetic-media incident crosses the threshold.</p>
+          <ul class="bullets">
+            <li>Tunes the fusion model per scenario</li>
+            <li>Owns the SOAR runbook library</li>
+            <li>Conducts the post-incident review</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-icon">📣</div>
+          <h3>Comms &amp; legal</h3>
+          <p>Owns the public-facing response when a deepfake is already in the wild. Critical for the reputation-attack scenario.</p>
+          <ul class="bullets">
+            <li>Pre-approved holding statements per scenario</li>
+            <li>Coordinates with platform takedown teams</li>
+            <li>Owns the regulator and disclosure playbook</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== MATURITY MODEL ============== -->
+  <section id="maturity" class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">MATURITY MODEL</span>
+        <h2>Five levels, an honest ladder</h2>
+        <p>Most orgs start at L1 and stall at L2. L3 is the point where the program is real, not aspirational. L4 and L5 are continuous-improvement territory.</p>
+      </div>
+
+      <div class="maturity">
+        <div class="maturity-row">
+          <div class="lvl">L1</div>
+          <div class="lbl"><strong>Ad-hoc</strong><small>No defined owner. Detection happens by accident. Incidents get handled in the moment, often with a partial response.</small></div>
+          <div class="pct">~10%</div>
+        </div>
+        <div class="maturity-row">
+          <div class="lvl">L2</div>
+          <div class="lbl"><strong>Reactive</strong><small>Some detection tooling in place. Response is manual. A handful of staff have seen a real deepfake and know the symptoms.</small></div>
+          <div class="pct">~30%</div>
+        </div>
+        <div class="maturity-row">
+          <div class="lvl">L3</div>
+          <div class="lbl"><strong>Defined</strong><small>Owned program, layered detection, four written playbooks, quarterly drills, metrics tracked. Most board reports live here.</small></div>
+          <div class="pct">~55%</div>
+        </div>
+        <div class="maturity-row">
+          <div class="lvl">L4</div>
+          <div class="lbl"><strong>Quantitative</strong><small>Fusion model tuned per scenario, signal library refreshed quarterly, drills scored, false-positive rate optimized. Vendor mix is intentional.</small></div>
+          <div class="pct">~80%</div>
+        </div>
+        <div class="maturity-row">
+          <div class="lvl">L5</div>
+          <div class="lbl"><strong>Optimizing</strong><small>Continuous red-team, model-aware detection refresh, cross-industry sharing, scenario planning for next-generation attacks. The program is a moat.</small></div>
+          <div class="pct">~95%</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== PLAYBOOKS ============== -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">RUNBOOKS</span>
+        <h2>Four pre-approved playbooks <span class="nist-chip-row"><button class="nist-chip"
+            data-nist-id="NIST SP 800-53 r5 · IR-04"
+            data-nist-title="Incident handling"
+            data-nist-body="IR-04 requires documented incident response procedures that are tested, reviewed, and updated. The four runbooks on this page (PB-01 to PB-04) are the artifacts that satisfy IR-04. They should be exercised in a tabletop at least quarterly and revised after every real incident or drill."
+            data-nist-link="https://csrc.nist.gov/Projects/risk-management/sp800-53-controls/release-search?controls=IR-04"
+            data-nist-link-label="View IR-04 on NIST">IR-04</button></span></h2>
+        <p>When the alert fires, no one should be asking "what do we do now?" The first decision is already made.</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="card">
+          <div class="card-icon">💸</div>
+          <h3>PB-01 · Wire transfer impersonation</h3>
+          <ul class="bullets">
+            <li>Hold the transfer automatically if fusion score &lt; 0.4</li>
+            <li>Trigger callback to a known-good number from the recipient's directory</li>
+            <li>Engage fraud team within 15 minutes</li>
+            <li>Document the voice sample for forensic review</li>
+            <li>Post-incident review within 5 business days</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-icon">📰</div>
+          <h3>PB-02 · Reputation attack</h3>
+          <ul class="bullets">
+            <li>Pre-approved holding statement deployed in &lt; 30 minutes</li>
+            <li>Engage platform takedown teams in parallel</li>
+            <li>Coordinate with investor relations and legal</li>
+            <li>Brief board chair and CEO within 60 minutes</li>
+            <li>Publish forensic findings within 7 days</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-icon">🔑</div>
+          <h3>PB-03 · Identity bypass</h3>
+          <ul class="bullets">
+            <li>Freeze affected account and session tokens</li>
+            <li>Force step-up authentication on the legitimate user</li>
+            <li>Review access logs for lateral movement</li>
+            <li>Notify IAM team and rotate exposed credentials</li>
+            <li>Update the voice/face enrollment if compromised</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-icon">🎯</div>
+          <h3>PB-04 · Targeted phishing</h3>
+          <ul class="bullets">
+            <li>Pull the lure from inboxes and messaging platforms</li>
+            <li>Push a same-day awareness note to the affected cohort</li>
+            <li>Block the sender domain and any known indicators</li>
+            <li>Trigger a micro-drill for adjacent teams</li>
+            <li>Feed the lure to the detection model for retraining</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== METRICS ============== -->
+  <section id="metrics" class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">METRICS</span>
+        <h2>What the program reports up <span class="nist-chip-row"><button class="nist-chip"
+            data-nist-id="NIST SP 800-53 r5 · CA-07"
+            data-nist-title="Continuous monitoring"
+            data-nist-body="CA-07 (Continuous Monitoring) is the control that justifies the six program metrics below. It requires the organization to maintain ongoing awareness of information security, vulnerability, and threat information. The metrics here are the deepfake-program's CA-07 evidence pack."
+            data-nist-link="https://csrc.nist.gov/Projects/risk-management/sp800-53-controls/release-search?controls=CA-07"
+            data-nist-link-label="View CA-07 on NIST">CA-07</button></span></h2>
+        <p>If a metric does not drive a decision, it does not belong in the report.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="card" style="text-align:center;">
+          <div class="stat-num" style="font-size:2.6rem;"><span data-count="90" data-suffix="%">0</span></div>
+          <h3 style="margin-top:14px;">Drill pass rate</h3>
+          <p>Percent of workforce that correctly identifies a synthetic-media lure in a controlled drill. Quarterly target.</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div class="stat-num" style="font-size:2.6rem;"><span data-count="15" data-suffix=" min">0</span></div>
+          <h3 style="margin-top:14px;">Time to detect</h3>
+          <p>Median time from attack launch to detection signal fired. Aim for under 15 minutes for live channels.</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div class="stat-num" style="font-size:2.6rem;"><span data-count="3" data-suffix="%">0</span></div>
+          <h3 style="margin-top:14px;">False positive rate</h3>
+          <p>Fraction of challenges that turn out to be legitimate. Target under 3 percent to keep the playbook credible.</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div class="stat-num" style="font-size:2.6rem;"><span data-count="100" data-suffix="%">0</span></div>
+          <h3 style="margin-top:14px;">Runbook coverage</h3>
+          <p>Percent of high-risk scenarios with a current, tested runbook. Target 100 percent, refresh annually.</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div class="stat-num" style="font-size:2.6rem;"><span data-count="48" data-suffix="h">0</span></div>
+          <h3 style="margin-top:14px;">Time to contain</h3>
+          <p>From detection to action that stops the attack. Includes the challenge, the callback, the hold.</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div class="stat-num" style="font-size:2.6rem;"><span data-count="4" data-suffix="/yr">0</span></div>
+          <h3 style="margin-top:14px;">Drill cadence</h3>
+          <p>Full-scenario drills per year, plus monthly micro-drills. Drill or it is not a program.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== CTA ============== -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <div>
+          <h2>The program runs on people, not just tech.</h2>
+          <p>Drills turn the playbooks into reflexes. The next module is the workforce training loop that keeps recognition rates high.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="training.html" class="btn btn--primary">Open Workforce Training <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom:14px;"><img src="assets/logo.png" alt="Deepfake Defense" class="brand-logo" />
+
+            <span class="brand-text">Deepfake Defense<small>2026 INITIATIVE</small></span>
+          </a>
+          <p style="margin-top:14px; font-size:0.9rem;">A reference program for one of the eight Gartner 2026 cybersecurity projects: building an enterprise deepfake defense from governance to drills.</p>
+        </div>
+        <div>
+          <h4>Reference</h4>
+          <ul>
+            <li><a href="threat-landscape.html">Threat landscape</a></li>
+            <li><a href="detection.html">Detection stack</a></li>
+            <li><a href="program.html">Program framework</a></li>
+            <li><a href="training.html">Workforce training</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Program</h4>
+          <ul>
+            <li><a href="program.html#maturity">Maturity model</a></li>
+            <li><a href="program.html#framework">5-step framework</a></li>
+            <li><a href="program.html#metrics">Metrics that matter</a></li>
+            <li><a href="resources.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in touch</h4>
+          <ul>
+            <li><a href="resources.html#contact">Book a briefing</a></li>
+            <li><a href="resources.html#roi">ROI calculator</a></li>
+            <li><a href="resources.html#sources">Sources</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Reference site · inspired by Gartner Top 8 Cybersecurity Projects for 2026</span>
+
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
